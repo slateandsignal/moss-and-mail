@@ -44,3 +44,13 @@
 KEYS.md
 *.env
 **/.DS_Store
+
+# 6. The herb salt ebook landing page
+!/herbs/
+/herbs/*
+!/herbs/index.html
+!/herbs/download.html
+!/herbs/Moss-and-Mail-Herb-Salts-WEB.pdf
+!/herbs/assets/
+/herbs/assets/*
+!/herbs/assets/*.jpg
