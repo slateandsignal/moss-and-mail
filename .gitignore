@@ -54,3 +54,8 @@ KEYS.md
 !/herbs/assets/
 /herbs/assets/*
 !/herbs/assets/*.jpg
+
+# 7. Short link for the herb salt book
+!/salt/
+/salt/*
+!/salt/index.html
