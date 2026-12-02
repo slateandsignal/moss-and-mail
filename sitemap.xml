@@ -31,4 +31,22 @@
       <video:publication_date>2026-08-22</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://mossandmail.com/herbs/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://mossandmail.com/herbs/assets/ebook-cover.jpg</image:loc>
+      <image:title>Herb Salts, a free Moss &amp; Mail recipe book by Kayli Angeleaux</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mossandmail.com/herbs/assets/cilantro-salt.jpg</image:loc>
+      <image:title>Cilantro lime garlic herb salt</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://mossandmail.com/herbs/assets/lavender-sugar.jpg</image:loc>
+      <image:title>Lavender vanilla sugar</image:title>
+    </image:image>
+  </url>
 </urlset>
