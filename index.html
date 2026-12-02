@@ -1359,6 +1359,80 @@ footer {
 .jl-note { font-size: .82rem; color: #6B5860; margin: .25rem 0 0; }
 .jl-msg { margin: 1rem 0 0; font-size: .95rem; min-height: 1.4em; }
 .jl-msg.ok { color: #5F6843; } .jl-msg.err { color: #481827; }
+
+.ebook-feature {
+  background: #f5f0e6;
+  border-block: 1px solid #e6dccb;
+  padding: clamp(2.75rem, 6vw, 5.5rem) max(1.25rem, 5vw);
+}
+.ebook-feature__inner {
+  max-width: var(--max-wide);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 7vw, 6.5rem);
+  align-items: center;
+}
+.ebook-feature__eyebrow {
+  color: #525a37;
+  font: 0.78rem/1.5 var(--font-type);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.ebook-feature h2 {
+  font-size: clamp(2.5rem, 5.8vw, 5rem);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  margin: .48rem 0 .8rem;
+}
+.ebook-feature__description {
+  max-width: 32ch;
+  color: #5a3040;
+  font-size: clamp(1rem, 1.65vw, 1.19rem);
+  line-height: 1.65;
+}
+.ebook-feature__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6em;
+  min-height: 3rem;
+  margin-top: 1.55rem;
+  padding: .65rem 1.15rem;
+  background: #4b5135;
+  color: var(--white);
+  font: 1rem/1.3 var(--font-body);
+  text-align: center;
+}
+.ebook-feature__cta:hover { background: #384026; }
+.ebook-feature__cta:focus-visible { outline: 2px solid var(--plum); outline-offset: 4px; }
+.ebook-feature__art {
+  position: relative;
+  isolation: isolate;
+  padding: 0 12% 5.5% 0;
+}
+.ebook-feature__photo {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: 50% 54%;
+}
+.ebook-feature__cover {
+  position: absolute;
+  right: 1.5%;
+  bottom: 1%;
+  width: 41%;
+  height: auto;
+  border: 1px solid #dac6a6;
+  box-shadow: 0 8px 20px #33281d46;
+  transform: rotate(5deg);
+  transform-origin: center;
+}
+@media (max-width: 700px) {
+  .ebook-feature__inner { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
+  .ebook-feature__art { grid-row: 2; width: min(100%, 27rem); }
+}
 </style>
 </head>
 <body>
@@ -1420,6 +1494,25 @@ footer {
     <p class="body-text reveal reveal-delay-4" style="margin-top: 1.75rem;">
       Now as a less-younger mother I want to bring that magic and connection to you, dear reader. And so, every month, I sit down in the wilds of my Utah mountains and write a vulnerable and honest letter to you. This is Moss & Mail. A monthly snail mail letter club for women who are yearning for something slower, something tangible, something in their mailbox — not on a screen. Something to bring magic to your day.
     </p>
+  </div>
+</section>
+
+<section class="ebook-feature" aria-labelledby="herb-salts-title">
+  <div class="ebook-feature__inner">
+    <div class="ebook-feature__art">
+      <img class="ebook-feature__photo" src="/herbs/assets/cilantro-salt.jpg"
+        width="825" height="1100" loading="lazy" decoding="async"
+        alt="A bowl of cilantro lime garlic salt beside fresh limes and garlic">
+      <img class="ebook-feature__cover" src="/herbs/assets/ebook-cover.jpg"
+        width="849" height="1200" loading="lazy" decoding="async"
+        alt="Herb Salts recipe book cover by Kayli Angeleaux">
+    </div>
+    <div class="ebook-feature__copy">
+      <p class="ebook-feature__eyebrow">From Kayli’s kitchen</p>
+      <h2 id="herb-salts-title">Herb Salts</h2>
+      <p class="ebook-feature__description">I put five herb salt recipes into a little book, with a batch of lavender vanilla sugar tucked in at the end.</p>
+      <a class="ebook-feature__cta" href="/herbs/">Get the free recipe book <span aria-hidden="true">→</span></a>
+    </div>
   </div>
 </section>
 
