@@ -59,3 +59,11 @@ KEYS.md
 !/salt/
 /salt/*
 !/salt/index.html
+
+# 8. The page-turning reader for the herb salt book
+!/herbs/read/
+/herbs/read/*
+!/herbs/read/index.html
+!/herbs/read/pages/
+/herbs/read/pages/*
+!/herbs/read/pages/*.jpg
