@@ -1433,6 +1433,14 @@ footer {
   .ebook-feature__inner { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; }
   .ebook-feature__art { grid-row: 2; width: min(100%, 27rem); }
 }
+
+.nav:not(.scrolled) { background: var(--plum); }
+.letter-pause { background: var(--warm-gray); color: var(--plum); padding: 8rem 1.5rem 3.5rem; }
+.letter-pause > div { max-width: var(--max-prose); margin: auto; }
+.letter-pause h2 { font: normal clamp(1.7rem,4vw,2.45rem)/1.25 var(--font-body); }
+.letter-pause p { margin: 1.1em 0; font: 1.08rem/1.7 var(--font-body); }
+.letter-pause a,.letter-pause span { display: inline-block; padding: .9rem 1.4rem; background: var(--plum); color: white; }
+.letter-pause a:hover { text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -1451,6 +1459,16 @@ footer {
     <span></span><span></span><span></span>
   </button>
 </nav>
+<section class="letter-pause" aria-labelledby="letter-pause-heading">
+<div><h2 id="letter-pause-heading">A note about our handwritten letters</h2>
+<p>We’re temporarily pausing production of our handwritten letters while Kayli looks for a safe home for herself and her children. We don’t have a date for starting up again yet. We’ll let you know here as soon as things have settled down.</p>
+<p>Thank you for all the support you’ve given us and for taking the time to tell us what you’ve enjoyed about the letters. I’ll still pop in from time to time to share some of the videos we’ve taken of Kayli putting them together.</p>
+<p>I’ve set up a GoFundMe to help Kayli and her children get into a new home. If you know of a month-to-month rental or can put us in touch with someone who might be able to help, you can also send me a private message through the fundraiser.</p>
+<p>Raquel</p>
+<a rel="noopener noreferrer" href="https://www.gofundme.com/f/help-kayli-and-her-children-find-a-home-by-january-10">Visit Kayli’s GoFundMe</a>
+</div>
+</section>
+
 
 <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ HERO ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
 <section class="hero" aria-label="Hero">
