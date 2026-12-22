@@ -1441,6 +1441,9 @@ footer {
 .letter-pause p { margin: 1.1em 0; font: 1.08rem/1.7 var(--font-body); }
 .letter-pause a,.letter-pause span { display: inline-block; padding: .9rem 1.4rem; background: var(--plum); color: white; }
 .letter-pause a:hover { text-decoration: underline; }
+[data-paused] {cursor:not-allowed!important;opacity:.8}
+[data-paused]:focus-visible {outline:3px solid #ad8053;outline-offset:5px}
+#pause-tip {position:fixed;z-index:10000;width:max-content;max-width:calc(100vw - 24px);background:#481827;color:white;border:1px solid #fff9;padding:12px 16px;font:16px/1.4 Georgia,serif;box-sizing:border-box;text-align:center;border-radius:6px;box-shadow:0 4px 16px #0002;pointer-events:none}
 </style>
 </head>
 <body>
@@ -1454,7 +1457,7 @@ footer {
     <li><a href="#faq">Questions</a></li>
     <li><a href="#letter-update">Order update</a></li>
   </ul>
-  <a href="#letter-update" class="nav-cta">Orders paused</a>
+  <a data-paused aria-disabled="true" aria-describedby="pause-tip" role="button" tabindex="0" class="nav-cta">Orders paused</a>
   <button class="nav-burger" aria-label="Open menu" id="navBurger">
     <span></span><span></span><span></span>
   </button>
@@ -1487,11 +1490,9 @@ footer {
 <section class="letter-pause" id="letter-update" aria-labelledby="letter-pause-heading">
   <div>
     <h2 id="letter-pause-heading">Our most sincere apologies</h2>
-    <p>We’re so sorry to announce that we’re pausing new subscriptions and gift orders due to some urgent family housing and legal circumstances requiring our immediate attention.</p>
+    <p>We’re having to pause production of new handwritten letters while we attend to an urgent family situation involving housing and legal matters. We’re temporarily unable to accept new subscriptions or gift orders.</p>
     <p>If you already have a subscription, whether you purchased it yourself or received it as a gift, we’re doing our best to honor it through the end of your subscription term.</p>
-    <p>Kayli and her children need a safe place to live by January 10. I’ve set up a GoFundMe to help with the deposit and first month’s rent, groceries, gas and legal fees.</p>
-    <p>If you know of a month-to-month rental in Utah County or a Utah family law attorney who might be willing to take her case pro bono or at a reduced rate, you can send me a private message through the fundraiser.</p>
-    <p>Thank you for all the support you’ve given us.<br>Raquel</p>
+    <p>If you’d like to help Kayli and her children with housing and legal fees, here’s our GoFundMe.</p>
     <a rel="noopener noreferrer" href="https://www.gofundme.com/f/help-kayli-and-her-children-find-a-home-by-january-10">Visit Kayli’s GoFundMe</a>
   </div>
 </section>
@@ -1530,7 +1531,7 @@ footer {
       <p class="ebook-feature__eyebrow">From Kayli’s kitchen</p>
       <h2 id="herb-salts-title">Herb Salts</h2>
       <p class="ebook-feature__description">I put five herb salt recipes into a little book, with a batch of lavender vanilla sugar tucked in at the end.</p>
-      <a class="ebook-feature__cta" href="/herbs/">Get the free recipe book <span aria-hidden="true">→</span></a>
+      <a class="ebook-feature__cta" data-paused aria-disabled="true" aria-describedby="pause-tip" role="button" tabindex="0">Recipe book signups paused</a>
     </div>
   </div>
 </section>
@@ -1687,12 +1688,12 @@ footer {
 <section class="joinlist" id="letters">
   <div class="prose">
     <span class="eyebrow reveal">The list</span>
-    <h2 class="section-title reveal reveal-delay-1">Know when the letters<br>open next.</h2>
+    <h2 class="section-title reveal reveal-delay-1">Our mailing list is on pause.</h2>
     <p class="jl-lede reveal reveal-delay-2">
-      Only so many envelopes go out each month, and sign-ups close when they close. Put your name down and I will write to you first &mdash; when a month opens, when something special is coming, and now and then a note from the mountain while I am writing them.
+      We’re taking a break from sending emails, so we’ve paused new signups for now.
     </p>
 
-    <form class="jl-form reveal reveal-delay-3"
+    <template data-paused-form><form class="jl-form reveal reveal-delay-3"
           action="https://mossandmail.us7.list-manage.com/subscribe/post?u=0ced347425816f6636ddecf11&amp;id=ab002c9324"
           method="post" target="_blank" rel="noopener" novalidate>
       <div class="jl-row">
@@ -1707,7 +1708,8 @@ footer {
       </div>
       <button type="submit" name="subscribe" onclick="if(window.gtag){gtag('event','sign_up',{method:'letters_list'});}">Put me on the list</button>
       <p class="jl-note">Only when there is something worth telling you. Unsubscribe whenever you like.</p>
-    </form>
+    </form></template>
+<div class="jl-form"><button type="button" class="button" data-paused aria-disabled="true" aria-describedby="pause-tip">Email signups paused</button></div>
   </div>
 </section>
 
@@ -1735,13 +1737,13 @@ footer {
       ═══════════════════════════════════════════════════
     -->
     <div class="reveal reveal-delay-3" style="margin-top: 2rem; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
-      <a href="#letter-update" class="btn-join">
+      <a data-paused aria-disabled="true" aria-describedby="pause-tip" role="button" tabindex="0" class="btn-join">
         Orders temporarily paused
       </a>
       <p class="waitlist-fine">We’re doing our best to honor existing subscriptions through the end of each term.</p>
     </div>
 
-    <a href="#letter-update" class="gift-link reveal" style="margin-top: 1.5rem;">
+    <a data-paused aria-disabled="true" aria-describedby="pause-tip" role="button" tabindex="0" class="gift-link reveal" style="margin-top: 1.5rem;">
       Gift orders are paused
     </a>
   </div>
@@ -1949,7 +1951,7 @@ footer {
     <p>
       <a href="#letter-update">Order update</a>
       &nbsp;·&nbsp;
-      <a href="#letter-update">Gift orders paused</a>
+      <a data-paused aria-disabled="true" aria-describedby="pause-tip" role="button" tabindex="0">Gift orders paused</a>
     </p>
   </div>
 </footer>
@@ -2041,6 +2043,31 @@ document.querySelectorAll('.faq-question').forEach(btn => {
     }
   });
 });
+</script>
+<div id="pause-tip" role="tooltip" hidden>We’re so sorry. This is temporarily unavailable.</div>
+<script>
+(() => {
+ const tip = document.getElementById('pause-tip');
+ let timer;
+ const hide = () => { clearTimeout(timer); tip.hidden = true; };
+ document.querySelectorAll('[data-paused]').forEach(el => {
+   const show = () => {
+     clearTimeout(timer);
+     const r = el.getBoundingClientRect();
+     tip.hidden = false;
+     tip.style.left = Math.max(12, Math.min(innerWidth-tip.offsetWidth-12,(r.left+r.right-tip.offsetWidth)/2))+'px';
+     tip.style.top = (r.top > tip.offsetHeight+20 ? r.top-tip.offsetHeight-9 : r.bottom+9)+'px';
+   };
+   el.addEventListener('mouseenter',show);
+   el.addEventListener('focus',show);
+   el.addEventListener('mouseleave',hide);
+   el.addEventListener('blur',hide);
+   el.addEventListener('click',e=>{e.preventDefault();show();timer=setTimeout(hide,3500);});
+ });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape') hide();});
+ window.addEventListener('scroll',hide,{passive:true});
+ window.addEventListener('resize',hide);
+})();
 </script>
 </body>
 </html>
